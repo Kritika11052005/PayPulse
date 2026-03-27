@@ -1,0 +1,68 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment (VERY IMPORTANT)
+venv/
+env/
+ENV/
+
+# =========================
+# Machine Learning Models
+# =========================
+models/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.safetensors
+*.bin
+
+# =========================
+# Data Files
+# =========================
+data/
+*.csv
+*.jsonl
+*.parquet
+
+# =========================
+# Logs & Outputs
+# =========================
+logs/
+*.log
+outputs/
+results/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+
+# =========================
+# Build / Cache
+# =========================
+.cache/
+dist/
+build/
